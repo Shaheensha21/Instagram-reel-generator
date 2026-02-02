@@ -1,0 +1,8 @@
+Generate an engaging Instagram caption for the given video script.
+
+Rules:
+- Maximum 3 lines
+- Use emojis naturally
+- Add a call-to-action like "Save", "Share", or "Follow"
+
+Return only the caption text.

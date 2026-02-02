@@ -1,0 +1,36 @@
+1
+00:00:00,000 --> 00:00:06,000
+Most people think Machine Learning is complicated.
+
+2
+00:00:06,000 --> 00:00:13,000
+But here’s the truth no one tells you.
+
+3
+00:00:13,000 --> 00:00:20,000
+In the next few years, Machine Learning will completely change
+
+4
+00:00:20,000 --> 00:00:26,000
+how we work, learn, and grow.
+
+5
+00:00:26,000 --> 00:00:33,000
+If you ignore it, you’ll struggle.
+
+6
+00:00:33,000 --> 00:00:40,000
+If you understand it, you’ll stay ahead.
+
+7
+00:00:40,000 --> 00:00:46,000
+So the real question is not
+
+8
+00:00:46,000 --> 00:00:53,000
+whether Machine Learning matters…
+
+9
+00:00:53,000 --> 00:00:59,000
+It’s whether YOU are ready for it.
+

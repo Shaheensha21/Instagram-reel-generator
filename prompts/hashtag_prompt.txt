@@ -1,0 +1,6 @@
+Generate exactly 10 relevant Instagram hashtags.
+
+Rules:
+- Mix trending and niche hashtags
+- No explanations
+- Return hashtags in one line separated by spaces
