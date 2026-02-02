@@ -57,3 +57,60 @@ An end-to-end AI application that automatically generates Instagram Reels from a
 
 ## 📂 Project Structure
 
+Instagram-video-generator/
+│
+├── app.py # Streamlit app
+├── script_prompt.txt # LLM prompt for script generation
+├── video_merger.py # Video merging logic
+├── audio_utils.py # Voice generation
+├── subtitle_utils.py # SRT subtitle creation
+├── final_composer.py # FFmpeg final video composition
+├── assets/ # Static assets
+├── output/ # Generated videos (ignored in git)
+├── requirements.txt
+└── README.md
+
+
+---
+
+## ⚠️ Current Limitations
+
+- Stock video selection depends on availability
+- Audio speed is fixed (can be optimized further)
+- Designed primarily for short-form videos (Reels/Shorts)
+
+---
+
+## 🔮 Future Improvements
+
+- 🎵 Background music selection & mixing
+- 🎚 Adjustable voice speed and pitch control
+- 🌍 Multi-language subtitle support
+- 🧠 Smarter scene-to-duration allocation
+- ☁️ Cloud deployment with storage (AWS / GCP)
+- 📱 Direct Instagram posting via API
+- 🎨 Custom fonts, transitions, and animations
+- 🧩 User authentication and project history
+
+---
+
+## 💼 Use Case
+
+- Content creators
+- Social media managers
+- Marketing teams
+- AI-based video automation demos
+- Resume & portfolio project
+
+---
+
+## 🧑‍💻 Author
+
+**Shaik Abdul Shahansha**  
+MCA Student | AI & Cloud Enthusiast  
+LinkedIn: *(add your LinkedIn link)*  
+GitHub: *(add your GitHub link)*
+
+---
+
+⭐ If you like this project, give it a star!
